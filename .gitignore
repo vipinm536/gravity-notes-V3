@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build & Cache
+/.next/
+/out/
+/build/
+/dist/
+*.tsbuildinfo
+
+# Bloat directories (test media, local DBs)
+/upload/
+/download/
+/db/
+
+# Logs & Stats
+.accesslog
+.stats
+server.log
+dev.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment
+.env*
+
+# Lock file (standardizing on npm)
+bun.lock
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.pem
+
+# Misc
+/coverage/
+.vercel
+next-env.d.ts
+local-*
+.claude
+.z-ai-config
+test
+prompt
+
+# Skills directory
+/skills/
+
+# Mini-services & examples (optional, remove if you want them)
+# /mini-services/
+# /examples/
